@@ -26,7 +26,7 @@ Checks claims about India against official PLFS 2025 statistics and shows the ev
 - **Repeatable tests:** recorded LLM responses, so tests need no network, plus prompt-injection tests and a CI gate on eval regressions.
 
 **Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker, Cloudflare Workers AI, GitHub Actions
-[Live](https://poneglyph.dox-chat.in)
+[Live](https://poneglyph.dox-chat.in)· [GitHub](https://github.com/sanidhya284/poneglyph)
 
 ### URL Shortener with Asynchronous Analytics
 A full-stack URL shortener that keeps redirects independent of background analytics.
